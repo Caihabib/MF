@@ -1,0 +1,34 @@
+{
+  "detections": [
+    {
+      "bbox": [
+        44,
+        60,
+        265,
+        460
+      ],
+      "score": 1.0,
+      "class_id": "person"
+    },
+    {
+      "bbox": [
+        348,
+        180,
+        654,
+        425
+      ],
+      "score": 1.0,
+      "class_id": "vehicle"
+    },
+    {
+      "bbox": [
+        702,
+        112,
+        940,
+        355
+      ],
+      "score": 1.0,
+      "class_id": "cyclist"
+    }
+  ]
+}

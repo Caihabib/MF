@@ -1,0 +1,86 @@
+{
+  "fused": [
+    {
+      "bbox": [
+        47.67,
+        65.05,
+        267.49,
+        454.95
+      ],
+      "score": 0.9282,
+      "class_id": "person",
+      "sources": [
+        "thermal",
+        "visual"
+      ],
+      "member_count": 2
+    },
+    {
+      "bbox": [
+        346.74,
+        179.18,
+        653.26,
+        425.51
+      ],
+      "score": 0.9025,
+      "class_id": "vehicle",
+      "sources": [
+        "thermal",
+        "visual"
+      ],
+      "member_count": 2
+    },
+    {
+      "bbox": [
+        702.22,
+        112.96,
+        940.19,
+        355.56
+      ],
+      "score": 0.6782,
+      "class_id": "cyclist",
+      "sources": [
+        "thermal",
+        "visual"
+      ],
+      "member_count": 2
+    }
+  ],
+  "visual_count": 4,
+  "thermal_count": 3,
+  "metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "mAP": 1.0,
+    "per_class": {
+      "cyclist": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap": 1.0
+      },
+      "person": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap": 1.0
+      },
+      "vehicle": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "ap": 1.0
+      }
+    }
+  }
+}
